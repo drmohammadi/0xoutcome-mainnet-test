@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/indexer/tick?network=testnet",
+      "schedule": "17 3 * * *"
+    },
+    {
+      "path": "/api/indexer/tick?network=mainnet",
+      "schedule": "47 3 * * *"
+    }
+  ]
+}
