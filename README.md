@@ -13,7 +13,7 @@ Built for **Arc**  Circle's native-USDC stablecoin L1. Gas is paid in 6-decimal 
 ## Architecture
 
 - **Contracts** (Solidity 0.8.20): `MockUSDC`, `ConditionalTokens` (ERC-1155 outcome shares), `FixedProductMarketMaker` (constant-product AMM), `MarketFactory` (create + resolve), `MarketMetadata` (descriptions + image URLs, additive and owner-gated).
-- **Frontend** (Next.js 14 + wagmi + RainbowKit): market list, trade UI, admin panel.
+- **Frontend** (Next.js 14 + wagmi + RainbowKit): market list, trade UI, admin panel
 
 
 ## Install & Run
