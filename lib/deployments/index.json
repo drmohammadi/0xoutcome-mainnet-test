@@ -15,7 +15,7 @@
   "5042": {
     "chainId": "5042",
     "network": "arcMainnet",
-    "collateralToken": "MAINNET_NATIVE_USDC_ADDRESS",
+    "collateralToken": "0x3600000000000000000000000000000000000000",
     "isMockUSDC": false,
     "conditionalTokens": "0x23F5560039B60e8D318fD50586bD7b2AA434C0E2",
     "marketFactory": "0xD7c0f8622abcda7aCB7B824A2C1960FA48cB7849",
